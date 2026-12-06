@@ -1,0 +1,1 @@
+Complex structure correction before GROMACS dynamics simulation. Need to import the top1 complex after DE molecular docking for processing.
